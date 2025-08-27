@@ -1,0 +1,77 @@
+#projectssection {
+    position: relative;
+   }
+
+   .rectangleheader {
+    width: 100%;
+   }
+
+   .headers {
+    position: absolute;
+    z-index: 2;
+    color: #FFF;
+    text-align: left;
+    -webkit-text-stroke-width: 0.75px;
+    -webkit-text-stroke-color: #FFF;
+    font-family: 'Nunito', serif;
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 200;
+    line-height: normal; 
+   }
+
+   #projectheader {
+    align-items: flex-start;
+    justify-content: flex-start;   
+    left: 17%;
+    top: 55%;
+   }
+
+   #projectdesc {
+    color: #000;
+    text-align: left;
+    font-family: 'Gilroy', sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;  
+    margin-left: 28%;  
+    margin-top: 50px;
+   }
+
+   #projectsphoto {
+    width: 29.6875em;
+    height: 18.25em;
+    max-width: 100%;
+    position: absolute;
+    z-index: 2;  
+    left: 53%;
+    top: 38%;
+   }
+
+   .buttons {
+    width: 240px;
+    height: 68px;
+    flex-shrink: 0;
+    background-color: #737E2A;
+    color: #FFF;
+    text-align: center;
+    font-family: Gilroy;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;   
+    border-radius: 20px;
+    border: none;
+    margin-top: 110px;
+    margin-bottom: 5%;
+   }
+
+   #projectsbutton {
+    margin-top: 110px;
+    margin-bottom: 150px;
+   }
+
+   button:hover {
+    background-color: #848484;
+   }
