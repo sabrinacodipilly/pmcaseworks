@@ -1,0 +1,80 @@
+#building-green {
+    color: #737E2A;
+    font-family: 'Nunito', serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-align: left;
+    margin-top: 3%;
+    display: flex;
+    text-wrap: nowrap;
+    margin: 3% auto;
+    align-items: center;
+}
+
+#building-green::before,
+#building-green::after {
+  content: '';
+  height: 1px;
+  background-color: #737E2A; /* Your green line color */
+}
+
+#building-green::before {
+  margin-right: 20px;
+  width: 100%; /* Sets a responsive width for the lines (25% of viewport width) */
+  max-width: 73px;
+  margin-left: 15%;
+}
+
+#building-green::after {
+  margin-left: 20px; /* Add space between the right line and the text */
+  max-width: 695px;
+  width: 100%;
+}
+
+.descriptions {
+    max-width: 894px;
+    width: 100%;
+    font-size: 20px;
+    text-align: center;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 5%;
+}
+
+#smart-tech {
+    color: #737E2A;
+    font-family: 'Nunito', serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-align: right;
+    margin-top: 3%;
+    display: flex;
+    text-wrap: nowrap;
+    margin: 3% auto;
+    align-items: center;
+}
+
+#smart-tech:before,
+#smart-tech::after {
+  content: ''; /* This is required for pseudo-elements to work */
+  flex-grow: 0; /* Allow the lines to grow and take up space */
+  height: 1px;
+  background-color: #737E2A; /* Your green line color */
+}
+
+#smart-tech::before {
+  margin-right: 20px; /* Add space between the left line and the text */
+  max-width: 643px;
+  width: 100%;
+  margin-left: 15%;
+}
+
+#smart-tech::after {
+  margin-left: 20px; /* Add space between the right line and the text */
+  width: 100%; /* Sets a responsive width for the lines (25% of viewport width) */
+  max-width: 73px;
+}
