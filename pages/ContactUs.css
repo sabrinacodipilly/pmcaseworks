@@ -1,0 +1,47 @@
+#location-info {
+    display: flex;
+    align-items: center; /* Centers the whole block horizontally */
+    justify-content: center;
+    margin: 0 auto;
+    padding: 20px;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  
+  iframe {
+    max-width: 600px; /* Makes the map responsive */
+    width: 100%;
+    height: auto;
+    min-height: 450px;
+    margin-bottom: 2rem; /* Adds space below the map */
+  }
+  
+  #contactinfo {
+    display: flex; /* Makes this a flex container to arrange location and hours groups */
+    flex-direction: column; /* Stacks the location and hours vertically */
+    align-items: center; /* Centers the groups horizontally */
+    justify-content: center;
+    gap: 2rem; /* Adds space between location and hours */
+  }
+  
+  #location-item,
+  #hours-item {
+    display: flex;
+    flex-direction: column; /* Stacks the icon on top of the text */
+    align-items: center; /* Centers the icon and text horizontally */
+    text-align: center; /* Ensures the text is centered */
+  }
+  
+  #locationpic,
+  #clockpic {
+    width: 50px; /* Adjust size of icons */
+    height: auto;
+    margin-bottom: 15px; /* Adds space between icon and text */
+  }
+  
+  #locationtext,
+  #timetext {
+    font-family: 'Gilroy', sans-serif; /* Use your font */
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }

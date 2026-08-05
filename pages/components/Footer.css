@@ -1,0 +1,85 @@
+/* STYLE FOOTER */
+#bottomline {
+    display: block; /* This makes the span a block-level element */
+    width: 1277px; /* You can now set a fixed width */
+    height: 1px;
+    background: #CD2324;
+    margin: 0 auto; /* This centers the line on the page */
+    margin-bottom: 3%;
+  }  
+  
+   #bottompmlogo {
+    width: 202px;
+    height: 122px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    margin-right: 9%;
+   }
+
+   #bottomawilogo {
+    width: 295px;
+    height: auto;
+    flex-shrink: 0;
+    aspect-ratio: 295/106;
+   }
+
+   #bottomcontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2%;
+    }
+
+    .bottomsection {
+        text-align: center;
+        margin: 0 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: center;
+    }
+
+    .bottomheader {
+        color: #CD2324;
+        font-family: 'Gilroy', sans-serif;
+        font-size: 27px;
+        font-weight: 600;
+        line-height: 35px;
+        margin-bottom: 5px;
+        text-align: center;
+        
+    }
+
+    .bottomsection ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: left;
+        gap: 0px;
+    }
+
+    .bottomsection ul li {
+        font-family: 'Gilroy', sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 35px;
+        color: #000;
+        text-align: left; /* Align text to the left within each list item */   
+    }
+
+    #bottomcontactinfo {
+        text-align: left; /* Align text to the left */
+        color: #000;
+        font-family: 'Gilroy', sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 35px;
+        margin: 0 20px; /* Add some margin for separation */
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }

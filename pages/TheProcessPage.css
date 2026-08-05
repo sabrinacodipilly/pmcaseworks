@@ -1,0 +1,108 @@
+#meetingPic {
+    width: 108.67px;
+    height: 108.67px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;    
+}
+
+.pics {
+    border: 5px solid black; /* Sets a solid black border with a thickness of 2px */
+    border-radius: 50%;   /* This is the key property for making the border round */
+    padding: 5px; 
+}
+
+.steps {
+    color: #737E2A;
+    font-family: 'Nunito', serif;
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: left;
+    margin-bottom: 0.5%;
+}
+
+.descriptions {
+    max-width: 1057px;
+    width: 100%;
+    font-size: 20px;
+    text-align: left;
+}
+
+.step-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 3%;
+    text-align: left;
+}
+
+.text-wrapper {
+    text-align: left;
+}
+
+#design-wrapper {
+    width: 77px;  /* Set a width large enough to contain the image + padding + border */
+    height: 77px; /* Make it a square */
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    display: flex; /* Use flexbox to center the image */
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .divpics {
+    width: 100%; /* The image will take up 100% of the available space inside the wrapper */
+    height: auto; /* This maintains the aspect ratio */
+  }
+
+  #budget-wrapper {
+    width: 75px;
+    height: 75px;
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    display: flex; /* Use flexbox to center the image */
+    justify-content: center;
+    align-items: center;
+  }
+
+  #schedule-wrapper {
+    width: 81px;
+    height: 81px; 
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    display: flex; /* Use flexbox to center the image */
+    justify-content: center;
+    align-items: center;
+  }
+
+  #build-wrapper {
+    width: 77px;
+    height: 77px;
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    display: flex; /* Use flexbox to center the image */
+    justify-content: center;
+    align-items: center;
+  }
+
+  #future-wrapper {
+    width: 82px;
+    height: 82px;
+    border: 5px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    display: flex; /* Use flexbox to center the image */
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5%;
+  }
+
+  #future-text {
+    margin-bottom: 5%;
+  }
