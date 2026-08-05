@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from "react-router-dom";
 import './Footer.css';
 
 function Footer() {
@@ -8,17 +9,16 @@ function Footer() {
       <div id="bottomcontainer">
         <img id="bottompmlogo" src="/images/transparentlogo.png" alt="P&M Caseworks Logo" />
         <div className="bottomsection">
-          <h3 className="bottomheader">About Us</h3>
+          <h3 className="bottomheader"><Link to="/aboutus">About Us</Link></h3>
           <ul>
-            <li>The Process</li>
-            <li>Building Green/Smart Technology</li>
+            <li><Link to ="/theprocess">The Process</Link></li>
+            <li><Link to="/buildinggreen">Building Green/Smart Technology</Link></li>
           </ul>
         </div>
         <div className="bottomsection">
-          <h3 className="bottomheader">Contact Us</h3>
+          <h3 className="bottomheader"><Link to ="/contactus">Contact Us</Link></h3>
           <ul>
-            <li>Contact</li>
-            <li>Careers</li>
+            <li><Link to="/careers">Careers</Link></li>
             <li>Marketplace</li>
           </ul>
         </div>

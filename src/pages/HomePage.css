@@ -85,7 +85,7 @@
     text-align: center;
     -webkit-text-stroke-width: 0.75px;
     -webkit-text-stroke-color: #CD2324;
-    font-family: 'Nunito', serif;
+    font-family: 'Nunito', sans-serif;
     font-size: 40px;
     font-style: normal;
     font-weight: 200;
@@ -219,8 +219,8 @@
     text-align: right;
     -webkit-text-stroke-width: 0.75px;
     -webkit-text-stroke-color: #FFF;
-    font-family: 'Nunito', serif;
-    font-size: 45px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 2.95vw;
     font-style: normal;
     font-weight: 200;
     line-height: normal; 
@@ -236,11 +236,18 @@
     color: #000;
     text-align: left;
     font-family: 'Gilroy', sans-serif;
-    font-size: 22px;
+    font-size: 1.457vw;
     font-style: normal;
     font-weight: 600;
     line-height: normal;  
     margin-top: 50px;
     margin-left: 20%;
     margin-bottom: 150px;
+   }
+
+
+   @media screen and (max-width: 900px) {
+    #contactbutton + a {
+      text-decoration: none;
+    }
    }

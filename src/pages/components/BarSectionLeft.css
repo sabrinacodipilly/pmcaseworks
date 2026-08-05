@@ -14,7 +14,7 @@
     -webkit-text-stroke-width: 0.75px;
     -webkit-text-stroke-color: #FFF;
     font-family: 'Nunito', serif;
-    font-size: 45px;
+    font-size: 2.95vw;
     font-style: normal;
     font-weight: 200;
     line-height: normal; 
@@ -31,7 +31,7 @@
     color: #000;
     text-align: left;
     font-family: 'Gilroy', sans-serif;
-    font-size: 22px;
+    font-size: 1.457vw;
     font-style: normal;
     font-weight: 600;
     line-height: normal;  
@@ -40,8 +40,8 @@
    }
 
    #projectsphoto {
-    width: 29.6875em;
-    height: 18.25em;
+    width: 30vw;
+    height: 18vw;
     max-width: 100%;
     position: absolute;
     z-index: 2;  
@@ -56,7 +56,7 @@
     background-color: #737E2A;
     color: #FFF;
     text-align: center;
-    font-family: Gilroy;
+    font-family: 'Gilroy', sans-serif;
     font-size: 20px;
     font-style: normal;
     font-weight: 600;
@@ -65,6 +65,7 @@
     border: none;
     margin-top: 110px;
     margin-bottom: 5%;
+    text-decoration: none;
    }
 
    #projectsbutton {
@@ -74,4 +75,79 @@
 
    button:hover {
     background-color: #848484;
+   }
+
+
+   @media screen and (max-width: 900px) {
+    
+    /* 1. Reset the section to allow elements to stack */
+    #projectssection {
+        position: static; /* Remove relative positioning */
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Center content horizontally */
+    }
+
+    /* 2. Update the header for stacking and centering */
+    .headers {
+        position: static; /* Remove absolute positioning */
+        font-size: 30px; /* Reduce font size for mobile */
+        text-align: center; 
+        /* Optional: Remove text-stroke for better readability on small screens */
+        -webkit-text-stroke-width: 0; 
+        -webkit-text-stroke-color: transparent;
+        color: #CD2324; /* Use the red color for visibility */
+    }
+    
+    #projectheader {
+        position: static; 
+        left: auto;
+        top: auto;
+        margin: 20px auto 10px auto;
+        width: 90%;
+    }
+
+    /* 3. Make the background image fill the container and center the image */
+    #projectsphoto {
+        position: static; /* Remove absolute positioning */
+        left: auto;
+        top: auto;
+        width: 90%; /* Responsive width */
+        height: auto;
+        max-width: 400px; /* Cap the max size */
+        margin: 20px auto; /* Center the image */
+    }
+    
+    /* You can hide the geometric rectangle header on mobile for a cleaner look */
+    .rectangleheader {
+        display: none; 
+    }
+
+    /* 4. Center and wrap the description text */
+    #projectdesc {
+        text-align: center; /* Center the text */
+        font-size: 18px; /* Reduce font size */
+        margin: 20px auto; /* Remove fixed left margin and center block */
+        width: 90%; /* Use a responsive width */
+        max-width: 500px;
+    }
+    
+    /* 5. Center the button */
+    .buttons {
+        width: 90%; /* Make button full-width of container */
+        max-width: 300px;
+        display: block; /* Important: makes it take up space and allows auto margins to center */
+        margin: 40px auto 50px auto; /* Center with auto margins and adjust spacing */
+    }
+    
+    #projectsbutton {
+        /* Inherit the new margins from .buttons */
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+
+
+    #projectdesc + a {
+        text-decoration: none;
+    }
    }

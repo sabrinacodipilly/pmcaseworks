@@ -1,0 +1,13 @@
+  ul {
+    list-style: none;
+    padding: unset;
+    margin: unset;
+  }
+  
+  li {
+    transition: all linear 0.3s;
+  }
+  
+  .dropdown-menu {
+    transition: all linear 0.3s;
+  }

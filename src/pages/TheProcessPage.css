@@ -31,13 +31,14 @@
 
 .step-container {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     gap: 30px;
     margin-top: 3%;
+    text-align: left;
 }
 
-#text-wrapper {
+.text-wrapper {
     text-align: left;
 }
 
